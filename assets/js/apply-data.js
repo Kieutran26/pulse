@@ -31,7 +31,10 @@
     hiddenNodes.forEach((node) => {
       node.style.transition = "opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)";
       node.style.opacity = "1";
-      node.style.transform = "none";
+      const keepCenterX =
+        node.getAttribute("data-framer-layout-hint-center-x") === "true" ||
+        (node.getAttribute("style") || "").includes("translateX(-50%)");
+      node.style.transform = keepCenterX ? "translateX(-50%)" : "none";
     });
   }
 
