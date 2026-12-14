@@ -1,6 +1,6 @@
 (() => {
-  if (window.__folioxaSkillsIconInit) return;
-  window.__folioxaSkillsIconInit = true;
+  if (window.__pulseSkillsIconInit) return;
+  window.__pulseSkillsIconInit = true;
 
   function applyFilter(root, filter) {
     const buttons = root.querySelectorAll('.ski-filter');

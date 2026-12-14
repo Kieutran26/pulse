@@ -32,15 +32,15 @@ body,
 body * {
   --token-fa2a7897-bb76-4666-b7fa-9d8b24dba557: #b9e4e8 !important;
   --font-family: "Afacad Flux", sans-serif !important;
-  --framer-font-family: "Afacad Flux", sans-serif !important;
-  --framer-font-family-bold: "Afacad Flux", sans-serif !important;
-  --framer-font-family-italic: "Afacad Flux", sans-serif !important;
-  --framer-font-family-bold-italic: "Afacad Flux", sans-serif !important;
-  --framer-link-font-family: "Afacad Flux", sans-serif !important;
-  --framer-link-hover-font-family: "Afacad Flux", sans-serif !important;
-  --framer-link-current-font-family: "Afacad Flux", sans-serif !important;
-  --framer-blockquote-font-family: "Afacad Flux", sans-serif !important;
-  --framer-font-family-preview: "Afacad Flux", sans-serif !important;
+  --pulse-font-family: "Afacad Flux", sans-serif !important;
+  --pulse-font-family-bold: "Afacad Flux", sans-serif !important;
+  --pulse-font-family-italic: "Afacad Flux", sans-serif !important;
+  --pulse-font-family-bold-italic: "Afacad Flux", sans-serif !important;
+  --pulse-link-font-family: "Afacad Flux", sans-serif !important;
+  --pulse-link-hover-font-family: "Afacad Flux", sans-serif !important;
+  --pulse-link-current-font-family: "Afacad Flux", sans-serif !important;
+  --pulse-blockquote-font-family: "Afacad Flux", sans-serif !important;
+  --pulse-font-family-preview: "Afacad Flux", sans-serif !important;
 }
 
 html,
@@ -55,40 +55,40 @@ select {
 
 
 
-.framer-zurt0k {
+.pulse-zurt0k {
   justify-content: center !important;
 }
 
-.framer-1ygoaiw {
+.pulse-1ygoaiw {
   max-width: 100% !important;
 }
 
 #hero-heading-6 > h1,
 #hero-heading-7 > h1 {
   color: #2f8f9b !important;
-  --framer-text-color: #2f8f9b !important;
+  --pulse-text-color: #2f8f9b !important;
   font-weight: 700 !important;
 }
 
 /* Header "Liên hệ" button: hover to solid black with white text */
-nav[data-framer-name="Menu Items"] > div:nth-of-type(2) > a {
+nav[data-pulse-name="Menu Items"] > div:nth-of-type(2) > a {
   transition: background-color 0.22s ease, border-color 0.22s ease, transform 0.22s ease !important;
 }
-nav[data-framer-name="Menu Items"] > div:nth-of-type(2) > a:hover {
+nav[data-pulse-name="Menu Items"] > div:nth-of-type(2) > a:hover {
   background-color: #181817 !important;
   --border-color: #181817 !important;
   border-color: #181817 !important;
 }
-nav[data-framer-name="Menu Items"] > div:nth-of-type(2) > a:hover p,
-nav[data-framer-name="Menu Items"] > div:nth-of-type(2) > a:hover span {
+nav[data-pulse-name="Menu Items"] > div:nth-of-type(2) > a:hover p,
+nav[data-pulse-name="Menu Items"] > div:nth-of-type(2) > a:hover span {
   color: #ffffff !important;
-  --framer-text-color: #ffffff !important;
+  --pulse-text-color: #ffffff !important;
   --extracted-r6o4lv: #ffffff !important;
 }
 
 /* Disable hover effect on Hero "available for work" status badge */
-header[data-framer-name="Hero section"] [data-framer-name="Badge"],
-header[data-framer-name="Hero section"] [data-framer-name="Badge"] a {
+header[data-pulse-name="Hero section"] [data-pulse-name="Badge"],
+header[data-pulse-name="Hero section"] [data-pulse-name="Badge"] a {
   pointer-events: none !important;
   cursor: default !important;
 }
@@ -116,7 +116,7 @@ a[aria-label="Liên hệ"]:hover svg {
 }
 
 /* Match "#services" Giới thiệu tag to the "• KỸ NĂNG" pill style */
-#services [data-framer-name="Tag"] {
+#services [data-pulse-name="Tag"] {
   display: inline-flex !important;
   flex-direction: row !important;
   align-items: center !important;
@@ -128,7 +128,7 @@ a[aria-label="Liên hệ"]:hover svg {
   width: max-content !important;
   height: auto !important;
 }
-#services [data-framer-name="Tag"]::before {
+#services [data-pulse-name="Tag"]::before {
   content: "" !important;
   width: 6px !important;
   height: 6px !important;
@@ -137,7 +137,7 @@ a[aria-label="Liên hệ"]:hover svg {
   box-shadow: 0 0 0 3px rgba(185, 228, 232, 0.25) !important;
   flex: none !important;
 }
-#services [data-framer-name="Tag"] p {
+#services [data-pulse-name="Tag"] p {
   font-size: 11px !important;
   font-weight: 600 !important;
   letter-spacing: 0.08em !important;

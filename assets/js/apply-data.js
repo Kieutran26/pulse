@@ -1,17 +1,17 @@
 /**
  * apply-data.js
  * Đồng bộ dữ liệu từ data.js (window.PORTFOLIO_DATA) vào giao diện gốc
- * và xử lý menu mobile + cuộn mượt (không cần React/Framer runtime).
+ * và xử lý menu mobile + cuộn mượt (HTML/CSS/JS thuần).
  */
 (() => {
   const DATA = window.PORTFOLIO_DATA;
 
-  // 1. Đảm bảo cuộn mượt toàn trang & kích hoạt hiển thị các khối có animation Framer
+  // 1. Đảm bảo cuộn mượt toàn trang & kích hoạt hiển thị các khối có hiệu ứng xuất hiện
   document.documentElement.style.scrollBehavior = "smooth";
 
-  function restoreStaticFramerElements() {
+  function restoreStaticElements() {
     // Khôi phục icon máy bay giấy trong nút tròn Liên hệ (Hero) nếu Phosphor chưa render
-    document.querySelectorAll(".framer-1decttq-container").forEach((el) => {
+    document.querySelectorAll(".pulse-1decttq-container").forEach((el) => {
       if (!el.querySelector("svg")) {
         el.innerHTML =
           '<svg viewBox="0 0 24 24" fill="none" style="width:20px;height:20px;display:block" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -19,7 +19,7 @@
     });
 
     // Khôi phục icon chuột cuộn xuống nếu Phosphor chưa render
-    document.querySelectorAll(".framer-d3pyfu-container").forEach((el) => {
+    document.querySelectorAll(".pulse-d3pyfu-container").forEach((el) => {
       if (!el.querySelector("svg")) {
         el.innerHTML =
           '<svg viewBox="0 0 24 24" fill="none" style="width:20px;height:20px;display:block;color:#989897" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="6" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
@@ -27,12 +27,12 @@
     });
 
     // Hiển thị các khối có hiệu ứng xuất hiện (vốn đặt opacity:0 hoặc 0.001 ban đầu)
-    const hiddenNodes = document.querySelectorAll('#main [style*="opacity:0"], #main [style*="opacity: 0"], [data-framer-appear-id]');
+    const hiddenNodes = document.querySelectorAll('#main [style*="opacity:0"], #main [style*="opacity: 0"], [data-pulse-appear-id]');
     hiddenNodes.forEach((node) => {
       node.style.transition = "opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)";
       node.style.opacity = "1";
       const keepCenterX =
-        node.getAttribute("data-framer-layout-hint-center-x") === "true" ||
+        node.getAttribute("data-pulse-layout-hint-center-x") === "true" ||
         (node.getAttribute("style") || "").includes("translateX(-50%)");
       node.style.transform = keepCenterX ? "translateX(-50%)" : "none";
     });
@@ -40,11 +40,11 @@
 
   // 2. Xử lý nút Menu Mobile trên thanh điều hướng gốc
   function initMobileMenu() {
-    const burgerBtns = document.querySelectorAll('[data-framer-name="Mobile"] [data-framer-name="Menu"], [data-framer-name="Mobile"] [data-highlight="true"]');
+    const burgerBtns = document.querySelectorAll('[data-pulse-name="Mobile"] [data-pulse-name="Menu"], [data-pulse-name="Mobile"] [data-highlight="true"]');
     if (!burgerBtns.length) return;
 
     const dropdown = document.createElement("div");
-    dropdown.id = "folioxa-mobile-dropdown";
+    dropdown.id = "pulse-mobile-dropdown";
     dropdown.style.cssText =
       "position:fixed;top:86px;right:20px;width:220px;padding:18px 20px;border-radius:22px;background:#fff;border:1px solid #edeff3;box-shadow:0 18px 40px -16px rgba(23,24,28,.22);display:none;flex-direction:column;z-index:9999;font-family:'Afacad Flux',sans-serif;";
     dropdown.innerHTML = `
@@ -161,12 +161,12 @@
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", () => {
-      restoreStaticFramerElements();
+      restoreStaticElements();
       initMobileMenu();
       applyPortfolioData();
     });
   } else {
-    restoreStaticFramerElements();
+    restoreStaticElements();
     initMobileMenu();
     applyPortfolioData();
   }

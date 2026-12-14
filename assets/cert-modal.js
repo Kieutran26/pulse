@@ -1,6 +1,6 @@
 (() => {
-  if (window.__folioxaCertModalInit) return;
-  window.__folioxaCertModalInit = true;
+  if (window.__pulseCertModalInit) return;
+  window.__pulseCertModalInit = true;
 
   const CERTS = [
     {
@@ -89,7 +89,7 @@
     }
   ];
 
-  const STYLE_ID = 'folioxa-cert-modal-style';
+  const STYLE_ID = 'pulse-cert-modal-style';
   if (!document.getElementById(STYLE_ID)) {
     const style = document.createElement('style');
     style.id = STYLE_ID;

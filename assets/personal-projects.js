@@ -1,6 +1,6 @@
 (() => {
-  if (window.__folioxaPersonalGalleryInit) return;
-  window.__folioxaPersonalGalleryInit = true;
+  if (window.__pulsePersonalGalleryInit) return;
+  window.__pulsePersonalGalleryInit = true;
 
   function activatePanel(root, idx) {
     root.querySelectorAll('.pp5-panel').forEach((panel, i) => {

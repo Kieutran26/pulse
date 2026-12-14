@@ -1,10 +1,10 @@
-# Folioxa Clean — Mẫu Portfolio HTML/CSS/JS Thuần (Tự Sửa Trong 5 Phút)
+# Pulse Clean — Mẫu Portfolio HTML/CSS/JS Thuần (Tự Sửa Trong 5 Phút)
 
-Mẫu hồ sơ năng lực (Portfolio) viết lại hoàn toàn bằng **HTML / CSS / JS thuần** — không phụ thuộc Framer, không cần cài Node.js hay build tool. Mở trực tiếp `index.html` trên máy tính là chạy ngay!
+Mẫu hồ sơ năng lực (Portfolio) viết lại hoàn toàn bằng **HTML / CSS / JS thuần** — không cần cài Node.js hay build tool. Mở trực tiếp `index.html` trên máy tính là chạy ngay!
 
 ## Cấu trúc thư mục
 ```text
-folioxa-template/
+pulse/
 ├── data.js                 # 👈 CHỈ CẦN SỬA FILE NÀY (toàn bộ chữ, ảnh, dự án, chứng chỉ)
 ├── index.html              # Trang chủ
 ├── projects.html           # Trang danh sách tất cả dự án
@@ -28,5 +28,5 @@ folioxa-template/
 
 ## Cách đưa website lên mạng miễn phí
 - **GitHub Pages:** Upload thư mục lên GitHub → `Settings` → `Pages` → chọn nhánh `main` → lưu lại.
-- **Netlify Drop:** Kéo thả trực tiếp thư mục `folioxa-template` vào [app.netlify.com/drop](https://app.netlify.com/drop) là có link online sau 15 giây.
+- **Netlify Drop:** Kéo thả trực tiếp thư mục `pulse` vào [app.netlify.com/drop](https://app.netlify.com/drop) là có link online sau 15 giây.
 - **Vercel / Cloudflare Pages:** Kết nối repo GitHub, không cần điền Build Command (Output directory là `.`).
