@@ -26,7 +26,7 @@
       }
     });
 
-    // Hiển thị các khối Framer scroll-trigger vốn có opacity:0 chờ JS (vd: dòng Cuộn xuống, cột trái "Một chút về tôi" trong #services)
+    // Hiển thị các khối có hiệu ứng xuất hiện (vốn đặt opacity:0 hoặc 0.001 ban đầu)
     const hiddenNodes = document.querySelectorAll('#main [style*="opacity:0"], #main [style*="opacity: 0"], [data-framer-appear-id]');
     hiddenNodes.forEach((node) => {
       node.style.transition = "opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)";
